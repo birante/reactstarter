@@ -1,10 +1,10 @@
 import { Routes, Route } from 'react-router-dom'
-import Layout from './components/Layout'
+import Layout from '@/components/Layout'
 
-import Home from './pages/layout/Home'
-import About from './pages/layout/About'
-import Contact from './pages/layout/Contact'
-import NotFound from './pages/shared/NotFound'
+import Home from '@/pages/layout/Home'
+import About from '@/pages/layout/About'
+import Contact from '@/pages/layout/Contact'
+import NotFound from '@/pages/shared/NotFound'
 
 function App() {
   return (

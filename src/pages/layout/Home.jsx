@@ -1,4 +1,6 @@
 import { Link } from 'react-router-dom'
+import { Button } from '@/components/ui/button'
+import { Card, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 
 const features = [
   {
@@ -33,21 +35,18 @@ const features = [
 
 function FeatureCard({ icon, title, body }) {
   return (
-    <div
-      className="flex flex-col gap-4 p-6 rounded-2xl bg-white transition-shadow duration-200 hover:shadow-md"
-      style={{ border: '1px solid #DADCE0' }}
-    >
-      <div
-        className="w-12 h-12 rounded-xl flex items-center justify-center"
-        style={{ background: '#E8F0FE', color: '#1A73E8' }}
-      >
-        {icon}
-      </div>
-      <div>
-        <h3 className="text-base font-medium mb-1" style={{ color: '#202124' }}>{title}</h3>
-        <p className="text-sm leading-relaxed" style={{ color: '#5F6368' }}>{body}</p>
-      </div>
-    </div>
+    <Card className="transition-shadow duration-200 hover:shadow-md">
+      <CardHeader>
+        <div
+          className="w-12 h-12 rounded-xl flex items-center justify-center mb-2"
+          style={{ background: '#E8F0FE', color: '#1A73E8' }}
+        >
+          {icon}
+        </div>
+        <CardTitle>{title}</CardTitle>
+        <CardDescription>{body}</CardDescription>
+      </CardHeader>
+    </Card>
   )
 }
 
@@ -77,13 +76,14 @@ function Home() {
         </p>
 
         <div className="flex flex-col sm:flex-row gap-3 justify-center">
-          <Link
+          {/* <Link
             to="/contact"
             className="px-7 py-3 rounded-full text-sm font-medium text-white no-underline transition-all duration-150 hover:shadow-lg active:scale-95"
             style={{ background: '#1A73E8' }}
           >
             Get started for free
-          </Link>
+          </Link> */}
+          <Button> Get started for free</Button>
           <Link
             to="/about"
             className="px-7 py-3 rounded-full text-sm font-medium no-underline transition-colors duration-150 hover:bg-[#F8F9FA]"
